@@ -31,8 +31,8 @@ API REST para gerenciamento de pontos críticos de lixo urbano, desenvolvida com
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/ronipassion/trashtracker-backend.git
-cd trashtracker-backend
+git clone https://github.com/ronipassion/api-trashTrackk.git
+cd api-trashTrackk
 ```
 
 2. **Instale as dependências**
